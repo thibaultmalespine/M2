@@ -1,0 +1,3 @@
+pycryptodome
+tree-sitter-pgn==1.1.0
+tree-sitter
