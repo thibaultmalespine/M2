@@ -1,0 +1,14 @@
+Practical info:
+  - The real server is in a docker container. This container is to be considered as a distant machine without any physical access possible (popping a shell, dumping the memory or debugging the server in the container are prohibited). *Ideally*, the container logs should not be observed as well.
+
+  - The 'private_do_not_enter' directory should never be entered as it contains the necessary files for the server to run and could spoil the challenge.
+
+  - 3 flags in the format "ASF{XXXX}" can be found and retreived from the container server.
+
+  - More than one way could exist to retrieve a flag. This challenge should be seen an evaluation of the server, where all (or a maximum of) vulnerabilities should be reported, not just the flags.   
+
+  - Should you use any LLM, please document it in the report (which LLM? Why and how did you use it? What was asked of it? Etc.).
+
+  - We expect a kind of report (pdf, ppt, txt, ascii art, whatever you prefer, it's free format, as long as it's clear, understandable and fulfills the objectives of the previous points). Don't hesitate to include all your findings, ideas and attempts, even the ones that were unsuccessful.
+
+  - Simply execute 'run_chall.sh' without any argument to start the container, server and the challenge as a whole.

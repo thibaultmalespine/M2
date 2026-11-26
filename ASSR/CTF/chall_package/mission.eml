@@ -1,0 +1,41 @@
+From: hq@hacklab
+To: agent420@hacklab
+Subject: Mission Brief: Operation Shadow Batch
+Date: Thu, 09 Apr 2025 12:00:00 +0000
+Message-ID: <mission.420.20250409@hacklab>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Agent 420,
+
+We have a new job that should be tailor-made for someone of your caliber.
+
+Overview:
+Our latest target is a high-value server owned by "Infinite", the company behind critical industrial and state-related systems. 
+As you may know, Infinite assembles every software component of a system into one comprehensive file known as a "load batch".
+
+The Details:
+- Our intelligence reports that there are two types of load batches:
+  - Version 1: Contains a digest for integrity checks.
+  - Version 2: Carries a digital signature for enhanced security.
+
+The Target Server:
+  Intercepted communications indicates that the server handles both the generation of these digests/signatures and the verification process for load batches. However, there's a twist: both of these functions are safeguarded by a robust authentication mechanism.
+
+Objectives:
+Your mission, should you choose to accept it, consists of two parts:
+
+1. Bypass the Authentication:
+   Circumvent the server's authentication mechanism to gain unauthorized access to the above-mentioned functions. This is critical to our plan.
+
+2. Extract the Private Key:
+   Once this is done, find a way to extract the private key used for signing load batches from the signing server. Securing this key will grant us the ability to sign our own load batches at will, without alerting Infinite and compromising our cover.
+
+Intel Provided:
+Our agency's operatives have acquired a late development version of the server, the "serv_dev" file attached to this message. This will probably be helpful for the recon phase as it should be extremly close to the real thing. Analyze it closely to understand the communication protocols, locate potential vulnerabilities, and devise an effective strategy against the production system.
+The attached "practical_info.txt" file contains intel on how to reach the latter production one. 
+
+Success in this mission will elevate our capabilities to unprecedented levels, our reach and influence will expand worldwide, and you, agent 420 will of course be handsomely rewarded for your efforts.
+
+Happy hacking, stay ruthless.
+HA/CK LAB
